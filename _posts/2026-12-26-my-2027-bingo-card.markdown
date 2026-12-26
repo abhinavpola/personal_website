@@ -1,0 +1,7 @@
+---
+layout: post
+title:  "My 2027 bingo card"
+date:   2026-12-26 11:44:28 -0800
+---
+
+![My 2027 bingo card]({{ "/assets/images/2027-bingo-card.svg" | relative_url }})
